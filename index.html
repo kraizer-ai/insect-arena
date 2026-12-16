@@ -1,20 +1,48 @@
 <!doctype html>
 <html lang="ko">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="robots" content="noindex">
-<title>INSECT ARENA · 준비 중</title>
-<meta name="theme-color" content="#07131c">
-<link rel="icon" href="icon.svg" type="image/svg+xml">
-<style>
-html,body{margin:0;height:100%;background:#07131c;color:#f6f1e3;font-family:Pretendard,'Apple SD Gothic Neo','Malgun Gothic',system-ui,sans-serif;word-break:keep-all}
-body{display:flex;flex-direction:column;align-items:center;justify-content:flex-end;gap:14px;box-sizing:border-box;min-height:100dvh;padding:24px 20px calc(8vh + env(safe-area-inset-bottom));text-align:center;background:linear-gradient(#07131c00 45%,#07131cf2 88%),url(insect.webp?v=2) 50% 40%/cover #07131c}
-@media (max-aspect-ratio:1/1){body{padding-bottom:26vh;background:linear-gradient(#07131c00 38%,#07131c 58%),url(insect.webp?v=2) 50% 0/auto 58% no-repeat #07131c}}
-img{width:min(86vw,560px,90vh);height:auto;filter:drop-shadow(0 6px 18px #000a)}
-p{margin:0;font-size:clamp(18px,2vw,24px);font-weight:800;text-shadow:0 2px 8px #000}
-a{position:fixed;right:12px;bottom:calc(6px + env(safe-area-inset-bottom));padding:6px;font-size:12px;color:#c9d6d6b3}
-</style>
-</head>
-<body><img src="insect-logo.webp" width="900" height="276" alt="INSECT ARENA"><p>곤충 영웅 3 대 3 대전, 준비 중이에요.</p><a href="credits.txt">그림 출처</a></body>
+  <head>
+    <base href="/b1216a/" />
+    <meta name="insect-build" content="12-16a" />
+    <meta name="insect-lobby" content="https://insect-arena.byeoksa.workers.dev" />
+    <meta name="description" content="장수풍뎅이, 말벌, 사마귀가 숲에서 벌이는 3 대 3 대전. 설치 없이 브라우저에서 바로 플레이하세요." />
+    <meta property="og:title" content="INSECT ARENA · 곤충 영웅 3 대 3 대전" />
+    <meta property="og:description" content="장수풍뎅이, 말벌, 사마귀가 숲에서 벌이는 3 대 3 대전. 설치 없이 브라우저에서 바로 플레이하세요." />
+    <meta property="og:image" content="https://insect.dongtan.win/share.jpg" />
+    <meta property="og:url" content="https://insect.dongtan.win/" />
+    <link rel="apple-touch-icon" href="/touch.png" />
+    <script>globalThis.insectMedia={"abilities.png":"./abilities.webp","arena-title.png":"./arena-title.webp","branches.png":"./branches.webp","canopy.png":"./canopy.webp","crests.png":"./crests.webp","deck.png":"./deck.webp","estuary.png":"./estuary.webp","faces.png":"./faces.webp","forest.png":"./forest.webp","frames.png":"./frames.webp","fruit.png":"./fruit.webp","grove.png":"./grove.webp","heroes.png":"./heroes.webp","landscapes.png":"./landscapes.webp","lunar.png":"./lunar.webp","mine.png":"./mine.webp","moon.png":"./moon.webp","moves-a.png":"./moves-a.webp","moves-e.png":"./moves-e.webp","moves-q.png":"./moves-q.webp","moves-r.png":"./moves-r.webp","moves-w.png":"./moves-w.webp","names.png":"./names.webp","orbit.png":"./orbit.webp","rain.png":"./rain.webp","skills.png":"./skills.webp","slate.png":"./slate.webp","soil.png":"./soil.webp","strata.png":"./strata.webp","supplies.png":"./supplies.webp","titles.png":"./titles.webp","trees.png":"./trees.webp"}</script>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no"
+    />
+    <meta name="theme-color" content="#080b14" />
+    <title>INSECT ARENA · 곤충 대전</title>
+    <link rel="icon" href="./mark.svg" />
+    <script type="module" crossorigin src="./assets/index-CMgqwpGn.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-tiea6eNB.css">
+  </head>
+  <body style="margin: 0; background: #060912">
+    <div id="game">
+      <div id="sky"></div>
+      <canvas id="view"></canvas>
+      <div id="ui"></div>
+      <div id="overlay"></div>
+      <div
+        id="boot"
+        style="
+          position: fixed;
+          inset: 0;
+          display: grid;
+          place-content: center;
+          text-align: center;
+          color: #eee;
+          background: #060912;
+          font: italic bold 28px Arial;
+        "
+      >
+        INSECT ARENA
+      </div>
+    </div>
+  </body>
 </html>
