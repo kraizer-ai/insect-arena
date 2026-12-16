@@ -4,6 +4,3 @@ Actaeon (Megasoma actaeon): adapted from "Megasoma actaeon" by dendeba
 https://www.thingiverse.com/thing:3718226
 CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
 Changes: cut into moving parts, horns and profile reshaped, textured, posed and rendered.
-
-Forest light, bark, moss, ferns and bark chips: Poly Haven (CC0)
-https://polyhaven.com
