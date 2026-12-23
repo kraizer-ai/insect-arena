@@ -5,7 +5,42 @@ Tutorial narration, insect vocalizations and skill sound effects created with El
 The bundled recordings were made on the Free plan for personal, non-commercial use.
 https://elevenlabs.io/docs/overview/administration/billing
 The game plays the edited recordings locally. No ElevenLabs account or network access is needed to play.
-Hero portraits, attack and item illustrations, ranks, landscapes and title art were made with OpenAI image generation.
+Portraits, technique, item and landscape pictures are photographs of the game's own scenes (tools/photos.mjs).
+Ranks and title art, and the pictures of the 2D edition, were made with OpenAI image generation.
+
+The insects, forests and things of the realistic edition
+Built from open scans of real specimens and materials. The scans were re-posed, cut into joints, re-meshed, reduced,
+recoloured in places, given skeletons and packed for this game. Costumes, nests, ant mounds, unripe fruit and burrs are own work.
+CC BY 4.0 https://creativecommons.org/licenses/by/4.0/   CC0 https://creativecommons.org/publicdomain/zero/1.0/
+
+ffish.asia / floraZia.com (Yuichi Kano) https://ffish.asia https://floraZia.com, CC BY 4.0 or CC0
+(the authors ask that their media are not used for training AI)
+Praying mantis, QS1481-W01 https://sketchfab.com/3d-models/c9d40a1e1218419281036a0195f12809
+Vespa mandarinia, QUYK-11511 https://sketchfab.com/3d-models/0951cc427987417e8ccffc6ed40e25e8
+Anax parthenope, QS1459-W02 https://sketchfab.com/3d-models/dfb6e8479b9245739a66e8d1b413969d
+Kirkaldyia deyrolli, QUYK-10523 https://sketchfab.com/3d-models/efab590f9ef54bff80c4505a0df4cc44
+Trypoxylus dichotomus (legs and underside of the Hercules and Actaeon beetles) https://sketchfab.com/3d-models/27c5c17dab7c4143821a7ecc1bfa2def
+Dorcus titanus (stag beetle; the jaws were re-shaped after Dorcus hopei) https://sketchfab.com/3d-models/b4edbf4484244c72bc2d39e67d1dd7da
+Prionus insularis (longhorn beetle, re-shaped after Callipogon relictus) https://sketchfab.com/3d-models/269cd3a71b02491bb321ebf0c400d782
+Cicada shell, Hyalessa maculaticollis https://sketchfab.com/3d-models/a8d0a55220f14df7a211543c619e2132
+Acorn, Quercus acutissima https://sketchfab.com/3d-models/8b1eb13e663e45ed9e922bce28d841a9
+Chestnut, Castanea crenata https://sketchfab.com/3d-models/48cabdea35ed481da72f49f6c5d5385a
+Berries, Kadsura japonica https://sketchfab.com/3d-models/499d3ab3301a4e27be3b9e915d0b8aee
+Seed pod, Camellia sasanqua (gilded for the game) https://sketchfab.com/3d-models/5e5ba5f0ddc3476086e9d1be93ce6705
+
+Digital Archive of Natural History (DiNArDa), scanned with DISC3D
+Odontomachus davidsoni, CC BY 4.0 https://sketchfab.com/3d-models/24fbfe01c291423c9299ec4963f29c4e
+Carabus auronitens (bombardier beetle, re-shaped and recoloured after Pheropsophus jessoensis), CC BY 4.0 https://sketchfab.com/3d-models/138f12e0c10549bba03ec372e0e945dd
+Red oak acorn, CC0 https://sketchfab.com/3d-models/94bf085f6b5344afb18e45eb8fca5e85
+Pine cone 2, CC0 https://sketchfab.com/3d-models/7982178a74c24bfcbfa51af8cc726494
+
+Alexandre Tokovinine: UA MNH Rhino Beetle (shields of the Hercules beetle), CC BY 4.0 https://sketchfab.com/3d-models/87d857296547475aa16c854bf51cb91d
+University Libraries at Virginia Tech: Eastern Hercules Beetle (colours of the wing cases), CC BY 4.0 https://sketchfab.com/3d-models/a6f2a6fe7a3c4d19831f1bd79d664dcc
+b_nealie: Big hollow tree stump, CC BY 4.0 https://sketchfab.com/3d-models/ac4a0b1306734675abb09b2efaddec8b
+Michal Fanta: A Walnut, CC BY 4.0 https://sketchfab.com/3d-models/dd8ffd134d3a412e90e90070d9eaf9cf
+Prirodoslovni muzej Slovenije: Amanita muscaria, CC BY 4.0 https://sketchfab.com/3d-models/b393d75ab37b4be6ab6fabcc8cb39c2f
+Poly Haven https://polyhaven.com, CC0: soils, barks, rocks, ferns, weeds, twigs, the boot and the can, light of the forests
+ambientCG https://ambientcg.com, CC0: leaves, moss, foliage, and the cloth, leather, metal, wood and stone of the costumes
 
 meshoptimizer (MeshoptSimplifier)
 https://github.com/zeux/meshoptimizer
