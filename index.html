@@ -1,8 +1,8 @@
 <!doctype html>
 <html lang="ko">
   <head>
-    <base href="/b1223a/" />
-    <meta name="insect-build" content="12-23a" />
+    <base href="/b1224a/" />
+    <meta name="insect-build" content="12-24a" />
     <meta name="insect-lobby" content="https://insect-arena.byeoksa.workers.dev" />
     <meta name="description" content="장수풍뎅이, 말벌, 사마귀가 숲에서 벌이는 3 대 3 대전. 설치 없이 브라우저에서 바로 플레이하세요." />
     <meta property="og:title" content="INSECT ARENA · 곤충 영웅 3 대 3 대전" />
@@ -19,7 +19,26 @@
     <meta name="theme-color" content="#080b14" />
     <title>INSECT ARENA · 곤충 대전</title>
     <link rel="icon" href="./mark.svg" />
-    <script type="module" crossorigin src="./assets/index-CFmBk_aB.js"></script>
+    <script>
+      // The picture of the lobby's hero (src/client/stage-still.js), sent for before any of the game's code is here.
+      ;(function () {
+        if (!/^http/.test(location.protocol) || /[?&]classic\b/.test(location.search) || location.hash === '#duel') return
+        var hero = 2,
+          coat = 'own',
+          shape = innerWidth / innerHeight
+        try {
+          var kept = JSON.parse(localStorage.getItem('insect-arena.client.1')) || {}
+          if (/^[0-9]$/.test(kept.hero)) hero = kept.hero
+          if (/^[a-z-]+$/.test(kept.skin || '')) coat = kept.skin
+        } catch (e) {}
+        var link = document.createElement('link')
+        link.rel = 'preload'
+        link.as = 'image'
+        link.href = './stage/' + hero + '-' + coat + '-' + (shape <= 1.05 ? 'tall' : shape < 1.96 ? 'full' : 'wide') + '.webp'
+        document.head.append(link)
+      })()
+    </script>
+    <script type="module" crossorigin src="./assets/index-DxHq6JL1.js"></script>
     <link rel="stylesheet" crossorigin href="./assets/index-DMRjFEb1.css">
   </head>
   <body style="margin: 0; background: #060912">
