@@ -42,6 +42,88 @@ Prirodoslovni muzej Slovenije: Amanita muscaria, CC BY 4.0 https://sketchfab.com
 Poly Haven https://polyhaven.com, CC0: soils, barks, rocks, ferns, weeds, twigs, the boot and the can, light of the forests
 ambientCG https://ambientcg.com, CC0: leaves, moss, foliage, and the cloth, leather, metal, wood and stone of the costumes
 
+The other animals: 39 species and forms that a hero can be, and the small ones that a totem calls
+Where a scan is named, the body was built from it: cut into joints, re-shaped after pictures of the species, re-meshed and
+recoloured. Everything else was modelled and painted by hand to the measures of the pictures named.
+
+Scans of real specimens
+Antscan, micro-CT of ants (Economo Lab, Okinawa Institute of Science and Technology and others), CC BY 4.0
+https://doi.org/10.1038/s41592-026-03005-0
+  Paraponera clavata CASENT0878046, Dinoponera quadriceps CASENT0744656 (for D. gigantea), Myrmecia croslandi (for M. gulosa),
+  Daceton armigerum, Odontomachus troglodytes, queen (for O. davidsoni)
+ffish.asia / floraZia.com (Yuichi Kano), CC0 or CC BY 4.0
+  Prosopocoilus inclinatus (four stag beetles: jaws and bodies re-shaped) https://sketchfab.com/3d-models/9e9c7e0c0aeb4cf68e597dc4cb325506
+  Rhomborrhina japonica (three goliath beetles) https://sketchfab.com/3d-models/92d86ba23a814868b52b9a160603bb39
+  Rhyothemis fuliginosa (outline and veins of the wings) https://sketchfab.com/3d-models/16fb27f5346943899986a0cd5e6522ac
+  Ranatra chinensis https://sketchfab.com/3d-models/3b8c0f978bb142a2818e03f0b5bf2828
+  Laccotrephes japonensis https://sketchfab.com/3d-models/aa71ef8982204af19a3a1c4ff3e7da2e
+  Damaster blaptoides, CC0 (belly and cross-sections of Carabus blaptoides viridipennis) https://sketchfab.com/3d-models/19b10fb1cc5d4ef390972b6dbddc6991
+  Cryptotympana facialis (for C. atrata: recoloured, made slimmer; legs, wings and beak are new) https://sketchfab.com/3d-models/b86213db973145ba95badd70131c0611
+  Locusta migratoria https://sketchfab.com/3d-models/b63750b883b446358265beca24b566bf
+  Aquarius paludum (measured for the water strider Gerris gracilicornis: side view, veins) https://sketchfab.com/3d-models/64e742a4b5e54943907595ee75ef41a8
+Digital Archive of Natural History (DiNArDa), scanned with DISC3D, CC BY 4.0
+  Anoplophora chinensis (six longhorn beetles) https://sketchfab.com/3d-models/07215be55dd34f38aefdf1fbe48f6eb9
+  Cicindela campestris (for C. chinensis) https://sketchfab.com/3d-models/b13a625c2e3b4b6aa26a27711a0cac39
+  Anthaxia nitidula (head of the jewel beetle Chrysochroa) https://sketchfab.com/3d-models/83be3dfb337d4acf9ec71dde66619ec4
+  Tytthaspis sedecimpunctata, CC0 (legs and underside of the ladybird Harmonia axyridis) https://sketchfab.com/3d-models/b14201002b5e4a22957819204be935d0
+Bernardo.Delgado: Megasoma elephas, CC BY 4.0 https://sketchfab.com/3d-models/faf3adb1cffb447b930da6007cf488cc
+n1k77: Ghost Mantis (Phyllocrania paradoxa), a sculpture, CC BY 4.0 https://sketchfab.com/3d-models/031c3dc9ff774027b5c9a0ee330cebab
+Auckland Museum: Giant Weta (measured for Deinacrida heteracantha), CC BY 4.0 https://sketchfab.com/3d-models/b1059de0b5e847a7870fd97ecc3d0b3a
+
+Photographs whose patterns are part of a body (cut out, straightened, cleaned of light and shadow)
+Idolomantis diabolica: Chiara (iNaturalist), CC BY 4.0, GBIF 3325865539; Martin Tlustos (iNaturalist), CC0, GBIF 3391655243
+Pseudocreobotra wahlbergii: galpinmd (iNaturalist), CC0, GBIF 5837624540; rosshawkins (iNaturalist), CC0, GBIF 5839827826
+Acrocinus longimanus: Hackwitz, Vanersborgs Museum, CC BY 4.0, GBIF 6398498134; Julien Touroult (iNaturalist), CC BY 4.0, GBIF 6943590765
+Rosalia coelestis: Chao (iNaturalist), CC0, GBIF 4067612485
+Trachyderes mandibularis: University of Arizona Insect Collection, CC0, GBIF 4454113739
+Pseudolestes mirabilis: Naturalis Biodiversity Center RMNH.INS.1523508, CC0, GBIF 4033771325
+Cicindela chinensis: University of Kansas Biodiversity Institute SEMC001657684, CC BY 4.0, GBIF 6367141305 (recoloured after the living beetle)
+Kallima limborgii (both faces of the wings of the leafwing): Lee Kong Chian Natural History Museum, National University of
+Singapore, ZRC_ENT00027065, CC BY 4.0, GBIF 2847204423 (straightened, mirrored, hidden strips filled in, window made clear)
+
+Outlines, veins and spots drawn over a photograph
+Pepsis grossa, wings: The Trustees of the Natural History Museum, London, CC BY 4.0, GBIF 2236803010; Seth Wollney (iNaturalist), CC BY 4.0, GBIF 4908517433
+Stilbum cyanurum, wings: Benjamin Healley, Museums Victoria, CC BY 4.0, GBIF 3497681308
+Megascolia procer, wings: Naturalis Biodiversity Center, CC0, GBIF 3325323303; National Museum of Natural History Luxembourg, CC0, GBIF 1892159502
+Mormolyce phyllodes: The Trustees of the Natural History Museum, London, CC BY 4.0, GBIF 3387288529, 3387290511, 3387290512, 3387291516,
+3387291517, 3387291518
+Harmonia axyridis: Lilian Cooper, CC BY 4.0, GBIF 6160249597
+Cryptotympana atrata, wings: The Trustees of the Natural History Museum, London, CC BY 4.0, GBIF 1847650033
+Apis cerana, wings: Northern Arizona University, CC0, GBIF 4872847370
+Baliga (Hagenomyia) micans, larva, outline and spots: Kim, Hyun-tae (iNaturalist), CC BY 4.0, observation 2482822
+
+Pictures that shapes, sizes and colours were read from
+CC BY 4.0: Cheongweei Gan, Cheryl Stinchcomb, Ian Dugdale, Kai Squires (Hymenopus coronatus); James GBIF 4946329299 (Idolomantis diabolica);
+Paul Hoekman (Phyllocrania paradoxa); Julien Touroult GBIF 1847570035, Uriel Andres Camargo Londono GBIF 2988370751, Paul Prior
+GBIF 4080609614 (Dynastes neptunus); Bea Leiderman GBIF 6234626116 and 6234775195, Hackwitz, Vanersborgs Museum GBIF 6398495334,
+desertnaturalist GBIF 5920452265 (Golofa porteri); Gerry van Tonder (Macrodontia cervicornis); Rafael Tosi (Acrocinus longimanus);
+Kristiina Hurme, JR Ferrer-Paris, Alvaro Rivas Godin, Daniel Mesa (Psalidognathus friendii); Maf Yunda GBIF 6552754389, ETHZ
+GBIF 5939029806 (Cyclommatus metallifer); Hackwitz, Vanersborgs Museum GBIF 6398490318, ETHZ GBIF 5939011629 (Lamprima adolphinae);
+ETHZ GBIF 5939035998 (Homoderus mellyi); California Academy of Sciences / AntWeb (Dinoponera, Myrmecia, Daceton);
+Australian Museum, Elaine Tan (Myrmecia gulosa); Niko Ioannidis (Odontomachus)
+The Trustees of the Natural History Museum, London GBIF 2236802845 and 2236803387, IDClaire GBIF 6413960672 (Pepsis grossa);
+Albert Cardona, iNaturalist observation 91326608 (Stilbum cyanurum);
+Kim, Hyun-tae GBIF 1249276574, りなべる GBIF 4904321227 (Laccotrephes japonensis); ETHZ GBIF 5938998366, 5938998894 and 5938999245 (Carabus
+blaptoides viridipennis); Mattia Menchetti GBIF 3759984147, Rafael Carbonell Font GBIF 3881447544 (Paussus favieri);
+げっとり GBIF 6352674409, 6399754343, 6399775542, 6414118410 and 6414128366, Timur Kalininsky GBIF 6413823374, unipon GBIF 6441413068
+(Nipponoluciola cruciata); Rod Powell, Australian Museum GBIF 1100283236 (Cryptotympana atrata);
+Rainer Breitling GBIF 6130455368, Darren Obbard GBIF 6178707106 and 6178571534 (Apis cerana); Wesley Webb GBIF 3468940401,
+Kate Curtis GBIF 5063867920, Flavien Saboureau GBIF 5069978604 (Deinacrida heteracantha);
+Licheng Shih GBIF 3858702634, Sagnik Dutta Roy GBIF 4978427460 (Gerris gracilicornis); Kim, Hyun-tae GBIF 1453238365 (larva of an antlion)
+CC0: Martin Tlustos, rosshawkins, galpinmd, Jun Matsui, Jim (iNaturalist); Yale Peabody Museum YPM ENT 451431; National Museum of
+Natural History Luxembourg; Arizona State University Hasbrouck Insect Collection ASUHIC0082835; Smithsonian NMNH (Eugenio Nearns);
+University of Texas Insect Collection (also Alejandro Santillana, Marshall Tidrick and Leticia Santillana, Insects Unlocked,
+GBIF 3818591334, Stilbum cyanurum); Naturalis; Natural History Museum, London; CBG
+Photography Group, USNM GBIF 3758704380 (Stilbum cyanurum); Kōsuke Onoda GBIF 6871521915, Chao GBIF 4067297566 (Ranatra chinensis);
+Colorado State University GBIF 4873698259 and 4873728636 (Apis cerana); Kennedy
+GBIF 6400699414, tuirnee GBIF 6422889009, 들꽃ㅅr랑 GBIF 6452077522, 木村龍之介 GBIF 6452407602 and 6452501880 (Cryptotympana atrata);
+Kōsuke Onoda GBIF 3858709088 (Nipponoluciola cruciata); george_vaughan GBIF 6452548026, Kōsuke Onoda GBIF 6551143566 (Locusta migratoria);
+Ben Keen GBIF 4018113049, Jun MATSUI GBIF 5198597542 (Gerris gracilicornis); Naturalis Biodiversity Center RMNH.PSS.P.119, 121 and 123, GBIF 2434356827, 2434357441 and 2434357897 (the pseudoscorpion that rides
+on the harlequin beetle)
+CC BY-SA 4.0, only measured: Didier Descouens, Museum de Toulouse, Wikimedia Commons Megascolia_procer_MHNT_dos.jpg (proportions and
+yellow pattern of Megascolia procer); Edson Luis Fabro Gasperin, iNaturalist observation 25426241 (build of a Neocapritermes termite)
+Measures of the larva of an antlion: Zoological Studies 60:39 (2021), Baliga asakurae
+
 meshoptimizer (MeshoptSimplifier)
 https://github.com/zeux/meshoptimizer
 MIT License
@@ -73,6 +155,8 @@ Changes include segmentation, textures, articulation, profile and horn reshaping
 Audio sources from OpenGameArt.org, CC0 https://creativecommons.org/publicdomain/zero/1.0/
 Music and ambience have been level-matched, looped and encoded for offline playback.
 Sound effects are trimmed, filtered, resampled, layered and mixed with original percussion.
+The sounds of a landing blow (audio/blows) are cut from the impact, metal, wood, water, ground, interface and swish
+recordings below and layered with synthesised bass; the warning sounds of the insects are synthesised, not recorded.
 
 Emma_MA — Determined Pursuit (epic orchestra loop)
 https://opengameart.org/content/determined-pursuit-epic-orchestra-loop
