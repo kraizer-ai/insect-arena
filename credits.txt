@@ -108,7 +108,8 @@ blaptoides viridipennis); Mattia Menchetti GBIF 3759984147, Rafael Carbonell Fon
 げっとり GBIF 6352674409, 6399754343, 6399775542, 6414118410 and 6414128366, Timur Kalininsky GBIF 6413823374, unipon GBIF 6441413068
 (Nipponoluciola cruciata); Rod Powell, Australian Museum GBIF 1100283236 (Cryptotympana atrata);
 Rainer Breitling GBIF 6130455368, Darren Obbard GBIF 6178707106 and 6178571534 (Apis cerana); Wesley Webb GBIF 3468940401,
-Kate Curtis GBIF 5063867920, Flavien Saboureau GBIF 5069978604 (Deinacrida heteracantha);
+Kate Curtis GBIF 5063867920, Flavien Saboureau GBIF 5069978604 and 5069909764, Shaun Lee, iNaturalist observation 9081456
+(Deinacrida heteracantha); William Harland, iNaturalist observation 362635867 (Locusta migratoria);
 Licheng Shih GBIF 3858702634, Sagnik Dutta Roy GBIF 4978427460 (Gerris gracilicornis); Kim, Hyun-tae GBIF 1453238365 (larva of an antlion)
 CC0: Martin Tlustos, rosshawkins, galpinmd, Jun Matsui, Jim (iNaturalist); Yale Peabody Museum YPM ENT 451431; National Museum of
 Natural History Luxembourg; Arizona State University Hasbrouck Insect Collection ASUHIC0082835; Smithsonian NMNH (Eugenio Nearns);
@@ -117,7 +118,7 @@ GBIF 3818591334, Stilbum cyanurum); Naturalis; Natural History Museum, London; C
 Photography Group, USNM GBIF 3758704380 (Stilbum cyanurum); Kōsuke Onoda GBIF 6871521915, Chao GBIF 4067297566 (Ranatra chinensis);
 Colorado State University GBIF 4873698259 and 4873728636 (Apis cerana); Kennedy
 GBIF 6400699414, tuirnee GBIF 6422889009, 들꽃ㅅr랑 GBIF 6452077522, 木村龍之介 GBIF 6452407602 and 6452501880 (Cryptotympana atrata);
-Kōsuke Onoda GBIF 3858709088 (Nipponoluciola cruciata); george_vaughan GBIF 6452548026, Kōsuke Onoda GBIF 6551143566 (Locusta migratoria);
+Kōsuke Onoda GBIF 3858709088 (Nipponoluciola cruciata); george_vaughan GBIF 6452548026, Kōsuke Onoda GBIF 6551143566, Istvan Kovacs GBIF 6518642873 (Locusta migratoria);
 Ben Keen GBIF 4018113049, Jun MATSUI GBIF 5198597542 (Gerris gracilicornis); Naturalis Biodiversity Center RMNH.PSS.P.119, 121 and 123, GBIF 2434356827, 2434357441 and 2434357897 (the pseudoscorpion that rides
 on the harlequin beetle)
 CC BY-SA 4.0, only measured: Didier Descouens, Museum de Toulouse, Wikimedia Commons Megascolia_procer_MHNT_dos.jpg (proportions and
