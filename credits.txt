@@ -1,7 +1,7 @@
 INSECT ARENA
 
 Team editions only
-Tutorial narration, insect vocalizations and skill sound effects created with ElevenLabs (https://elevenlabs.io).
+The spoken guide and the shouts of the heroes were created with ElevenLabs (https://elevenlabs.io).
 The bundled recordings were made on the Free plan for personal, non-commercial use.
 https://elevenlabs.io/docs/overview/administration/billing
 The game plays the edited recordings locally. No ElevenLabs account or network access is needed to play.
@@ -153,32 +153,131 @@ https://www.thingiverse.com/thing:3718226
 CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
 Changes include segmentation, textures, articulation, profile and horn reshaping, fracture surfaces and animation.
 
-Audio sources from OpenGameArt.org, CC0 https://creativecommons.org/publicdomain/zero/1.0/
-Music and ambience have been level-matched, looped and encoded for offline playback.
-Sound effects are trimmed, filtered, resampled, layered and mixed with original percussion.
-The sounds of a landing blow (audio/blows) are cut from the impact, metal, wood, water, ground, interface and swish
-recordings below and layered with synthesised bass; the warning sounds of the insects are synthesised, not recorded.
+Sound effects and forests
+Cut, filtered, played faster or slower, layered and mixed for this game from real recordings (tools/sound/cues.py, beds.py).
+Nothing in them is synthesised. The answers of a struck insect are recordings of other insects or of things that sound alike.
 
-Emma_MA — Determined Pursuit (epic orchestra loop)
-https://opengameart.org/content/determined-pursuit-epic-orchestra-loop
-MintoDog — Hope (Orchestral battle music)
-https://opengameart.org/content/hopeorchestral-battle-music
-Cleyton Kauffman — Boss Battle Theme
-https://opengameart.org/content/boss-battle-theme
-TinyWorlds — Forest Ambience
-https://opengameart.org/content/forest-ambience
-Kresiek The Furry — AMB Rain Loop 2
-https://opengameart.org/content/amb-rain-loop-2
-StarNinjas — 10 Impact/Shield Blocks
-https://opengameart.org/content/10-impactshield-blocks
-rubberduck — Impact, metal, wood, water, ground and air recordings
-https://opengameart.org/content/75-cc0-breaking-falling-hit-sfx
-https://opengameart.org/content/100-cc0-metal-and-wood-sfx
-https://opengameart.org/content/100-cc0-sfx-2
-Kenney — Interface Sounds
-https://opengameart.org/content/interface-sounds
-artisticdude — Swishes Sound Pack
-https://opengameart.org/content/swishes-sound-pack
+Recordings from Freesound, CC BY 4.0 https://creativecommons.org/licenses/by/4.0/  (all of them changed as said above)
+Benboncan
+  Wind In Bamboo https://freesound.org/s/69760/
+  Ropeswoosh 1 https://freesound.org/s/77936/
+  Ropeswoosh 2 https://freesound.org/s/77937/
+  Ropeswoosh 4 https://freesound.org/s/78248/
+  Ropeswoosh 5 https://freesound.org/s/78249/
+CGEffex
+  Breaking large ice https://freesound.org/s/113679/
+  HugeThunder 01 https://freesound.org/s/158981/
+  HugeThunder 00 https://freesound.org/s/158982/
+dobroide
+  20060628.night.beetle https://freesound.org/s/20528/
+EminYILDIRIM
+  Water Bubbles https://freesound.org/s/536110/
+  Water Drop https://freesound.org/s/536111/
+  Water Drop https://freesound.org/s/536112/
+  Fire Sizzle https://freesound.org/s/544634/
+  Volcano Lava Steam Burst https://freesound.org/s/548009/
+  Dragon Wing Flap https://freesound.org/s/571563/
+  Fly Insect Buzz Close Range https://freesound.org/s/592219/
+  Underwater Bubbles https://freesound.org/s/592639/
+InspectorJ
+  Ambience, Rain, Moderate, A https://freesound.org/s/321176/
+  Fizzy Drink Can, Opening, D https://freesound.org/s/393874/
+  Fizzy Drink Can, Opening, C https://freesound.org/s/393875/
+  Fizzy Drink Can, Opening, B https://freesound.org/s/393876/
+  Fizzy Drink Can, Opening, A https://freesound.org/s/393877/
+  Fizzy Drink Can, Opening, E https://freesound.org/s/393878/
+  Bamboo Swing, A1 https://freesound.org/s/394415/
+  Bamboo Swing, A3 https://freesound.org/s/394416/
+  Bamboo Swing, A2 https://freesound.org/s/394417/
+  Bamboo Swing, A5 https://freesound.org/s/394420/
+  Bamboo Swing, A4 https://freesound.org/s/394421/
+  Bamboo Swing, A6 https://freesound.org/s/394441/
+  Stab, Metal Knife in Lettuce, D https://freesound.org/s/413493/
+  Stab, Metal Knife in Lettuce, C https://freesound.org/s/413494/
+  Stab, Metal Knife in Lettuce, B https://freesound.org/s/413495/
+  Stab, Metal Knife in Lettuce, A https://freesound.org/s/413496/
+Julien Nicolas
+  BLATTE CORPS https://freesound.org/s/133794/
+juskiddink
+  Aspen tree in strong wind https://freesound.org/s/78955/
+  Strong Wind through leaves https://freesound.org/s/81188/
+klankbeeld
+  Relaxing stream underwater SHORT 141015 0442 https://freesound.org/s/254078/
+reinsamba
+  131024 brook black forest https://freesound.org/s/204195/
+zimbot
+  CelerySnap1 https://freesound.org/s/89372/
+  CelerySnap2 https://freesound.org/s/89373/
+  CelerySnap3 https://freesound.org/s/89374/
+  Crunch https://freesound.org/s/244479/
+  CracklingSquish https://freesound.org/s/244480/
+  ExtendedCrush https://freesound.org/s/244483/
+  SmashingResonance https://freesound.org/s/244492/
+
+Recordings from Freesound, CC0 https://creativecommons.org/publicdomain/zero/1.0/  (author: https://freesound.org/s/<number>/)
+000600: 187136
+Ali_6868: 384905 384906
+antoineopeng: 447319
+bbrocer: 398692
+Bini_trns: 354096 354098 354099
+Breviceps: 466795
+bsmacbride: 108524
+Camilo_Vargas13: 429787
+clgood: 436505
+cognito perceptu: 536900
+deleted_user_2104797: 164486
+deleted_user_7146007: 383799
+Engineer_815: 520071
+falcospizaetus: 489912 489913 489914 489915 489927 489935 489936 489937 489938
+felix.blume: 414110 584669
+FunWithSound: 402781
+Garuda1982: 575645
+jaegrover: 240549
+jc.sg: 565624 565625 565626
+Joao_Janz: 478704 478705 484021 484024 485240 485241 485242 485243 485244 485245 485246 485247 485248 485260 485261
+   485263 485264 485265 485266 485267 485269 504281 504282 504283 504284 504288 504387 504398 504405 504424 504438
+   504441 504442 504443 504444 504445 504446 504447 504458 504459 504478 504479 504480 504481 504482
+Kinoton: 351277 352845 397113 438977
+klangkonserve: 172624 172625 172626
+klau78: 546821
+krb21: 118608
+kyles: 177667 177671 452109 452244
+LamaMakesMusic: 403521 403523 403530 403624 403639 403641 403642 403643 403644 403645
+lolamadeus: 179365
+magnuswaker: 524216 524219 524222
+martinimeniscus: 162887
+MrFossy: 521844 589379 589450 589452
+newagesoup: 348241 348242 348243 348244
+nicotep: 547897 623758
+Nightflame: 422494 422495 422496 422497 422499 422504 422506 422508 422513
+Nox_Sound: 473583 495390 496420 506910 554148 558824 570492
+pimstoltz: 520882
+qubodup: 162900
+Rudmer_Rotteveel: 502505 502511 506659 506661 506662 506664 536407
+SamuelGremaud: 411810 411811 462922 517650 517651
+Sheyvan: 469608 470084 470122 475332 519006 519008 524290 540230 567053 568293 568294 568295 568298 568299 568301
+   568416 568417 568418 568419 568420 568421 569417 569418 569419 569422 569423 569428 569734 569735 569736 569737
+   569738 569739
+SpliceSound: 260130
+Spoxe: 459476
+squareal: 237407
+tbsounddesigns: 530146 530147 530149 530150 530151 530153
+ThePriest909: 278151
+toddcircle: 443886 443890
+typeoo: 521498
+warrenXG: 502207 502208 502209 502210 502211
+xenognosis: 137258
+Yin_Yang_Jake007: 415203
+Yuval: 198818
+
+Drums, wood blocks, claves, gongs, cymbals and harp of the effects: VSCO 2 Community Edition 1.1, CC0
+Versilian Studios / Sam Gossner, and Ivy Audio / Simon Dalzell where applicable
+https://versilian-studios.com/vsco-community/   https://github.com/sgossner/VSCO-2-CE
+
+Music
+Written for this game as scores (tools/sound/scores.py) and played by an AI model, ACE Music V1 Flash, on the maker's own computer;
+then chosen, cut to the bar and mastered. No musician played it.
+https://huggingface.co/ACE-Music/ACE-Music-V1-Flash
 
 three
 The MIT License
