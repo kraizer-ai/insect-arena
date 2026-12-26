@@ -1,6 +1,6 @@
 INSECT ARENA
 
-Team editions only
+Voices and pictures
 The spoken guide and the shouts of the heroes were created with ElevenLabs (https://elevenlabs.io).
 The bundled recordings were made on the Free plan for personal, non-commercial use.
 https://elevenlabs.io/docs/overview/administration/billing

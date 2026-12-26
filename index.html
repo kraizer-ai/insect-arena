@@ -1,8 +1,8 @@
 <!doctype html>
 <html lang="ko">
   <head>
-    <base href="/b1226c/" />
-    <meta name="insect-build" content="12-26c" />
+    <base href="/b1226d/" />
+    <meta name="insect-build" content="12-26d" />
     <meta name="insect-lobby" content="https://insect-arena.byeoksa.workers.dev" />
     <meta name="description" content="장수풍뎅이, 말벌, 사마귀가 숲에서 벌이는 3 대 3 대전. 설치 없이 브라우저에서 바로 플레이하세요." />
     <meta property="og:title" content="INSECT ARENA · 곤충 영웅 3 대 3 대전" />
@@ -10,7 +10,7 @@
     <meta property="og:image" content="https://insect.dongtan.win/share.jpg" />
     <meta property="og:url" content="https://insect.dongtan.win/" />
     <link rel="apple-touch-icon" href="/touch.png" />
-    <script>globalThis.insectMedia={"abilities.png":"./abilities.webp","arena-title.png":"./arena-title.webp","branches.png":"./branches.webp","canopy.png":"./canopy.webp","crests.png":"./crests.webp","deck.png":"./deck.webp","estuary.png":"./estuary.webp","faces.png":"./faces.webp","forest.png":"./forest.webp","frames.png":"./frames.webp","fruit.png":"./fruit.webp","grove.png":"./grove.webp","heroes.png":"./heroes.webp","landscapes.png":"./landscapes.webp","lunar.png":"./lunar.webp","mine.png":"./mine.webp","moon.png":"./moon.webp","moves-a.png":"./moves-a.webp","moves-e.png":"./moves-e.webp","moves-q.png":"./moves-q.webp","moves-r.png":"./moves-r.webp","moves-w.png":"./moves-w.webp","names.png":"./names.webp","orbit.png":"./orbit.webp","rain.png":"./rain.webp","skills.png":"./skills.webp","slate.png":"./slate.webp","soil.png":"./soil.webp","strata.png":"./strata.webp","supplies.png":"./supplies.webp","titles.png":"./titles.webp","trees.png":"./trees.webp"}</script>
+    <script>globalThis.insectMedia={"abilities.png":"./abilities.webp","arena-title.png":"./arena-title.webp","branches.png":"./branches.webp","canopy.png":"./canopy.webp","crests.png":"./crests.webp","estuary.png":"./estuary.webp","faces.png":"./faces.webp","forest.png":"./forest.webp","fruit.png":"./fruit.webp","heroes.png":"./heroes.webp","landscapes.png":"./landscapes.webp","lunar.png":"./lunar.webp","moves-a.png":"./moves-a.webp","moves-e.png":"./moves-e.webp","moves-q.png":"./moves-q.webp","moves-r.png":"./moves-r.webp","moves-w.png":"./moves-w.webp","skills.png":"./skills.webp","soil.png":"./soil.webp","strata.png":"./strata.webp","supplies.png":"./supplies.webp","trees.png":"./trees.webp"}</script>
     <meta charset="UTF-8" />
     <meta
       name="viewport"
@@ -22,7 +22,7 @@
     <script>
       // The picture of the lobby's hero (src/client/stage-still.js), sent for before any of the game's code is here.
       ;(function () {
-        if (!/^http/.test(location.protocol) || /[?&]classic\b/.test(location.search) || location.hash === '#duel') return
+        if (!/^http/.test(location.protocol) || /[?&]classic\b/.test(location.search)) return
         var hero = 2,
           coat = 'own',
           shape = innerWidth / innerHeight
@@ -38,12 +38,11 @@
         document.head.append(link)
       })()
     </script>
-    <script type="module" crossorigin src="./assets/index-_dSUsALo.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-DMRjFEb1.css">
+    <script type="module" crossorigin src="./assets/index-C7F6wGhX.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-B6B_Bkfh.css">
   </head>
   <body style="margin: 0; background: #060912">
     <div id="game">
-      <div id="sky"></div>
       <canvas id="view"></canvas>
       <div id="ui"></div>
       <div id="overlay"></div>

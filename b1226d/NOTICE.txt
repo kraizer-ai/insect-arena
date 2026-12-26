@@ -1,0 +1,649 @@
+INSECT ARENA
+
+Voices and pictures
+The spoken guide and the shouts of the heroes were created with ElevenLabs (https://elevenlabs.io).
+The bundled recordings were made on the Free plan for personal, non-commercial use.
+https://elevenlabs.io/docs/overview/administration/billing
+The game plays the edited recordings locally. No ElevenLabs account or network access is needed to play.
+Portraits, technique, item and landscape pictures are photographs of the game's own scenes (tools/photos.mjs).
+Ranks and title art, and the pictures of the 2D edition, were made with OpenAI image generation.
+
+The insects, forests and things of the realistic edition
+Built from open scans of real specimens and materials. The scans were re-posed, cut into joints, re-meshed, reduced,
+recoloured in places, given skeletons and packed for this game. Costumes, nests, ant mounds, unripe fruit and burrs are own work.
+CC BY 4.0 https://creativecommons.org/licenses/by/4.0/   CC0 https://creativecommons.org/publicdomain/zero/1.0/
+
+ffish.asia / floraZia.com (Yuichi Kano) https://ffish.asia https://floraZia.com, CC BY 4.0 or CC0
+(the authors ask that their media are not used for training AI)
+Praying mantis, QS1481-W01 https://sketchfab.com/3d-models/c9d40a1e1218419281036a0195f12809
+Vespa mandarinia, QUYK-11511 https://sketchfab.com/3d-models/0951cc427987417e8ccffc6ed40e25e8
+Anax parthenope, QS1459-W02 https://sketchfab.com/3d-models/dfb6e8479b9245739a66e8d1b413969d
+Kirkaldyia deyrolli, QUYK-10523 https://sketchfab.com/3d-models/efab590f9ef54bff80c4505a0df4cc44
+Trypoxylus dichotomus (legs and underside of the Hercules and Actaeon beetles) https://sketchfab.com/3d-models/27c5c17dab7c4143821a7ecc1bfa2def
+Dorcus titanus (stag beetle; the jaws were re-shaped after Dorcus hopei) https://sketchfab.com/3d-models/b4edbf4484244c72bc2d39e67d1dd7da
+Prionus insularis (longhorn beetle, re-shaped after Callipogon relictus) https://sketchfab.com/3d-models/269cd3a71b02491bb321ebf0c400d782
+Cicada shell, Hyalessa maculaticollis https://sketchfab.com/3d-models/a8d0a55220f14df7a211543c619e2132
+Acorn, Quercus acutissima https://sketchfab.com/3d-models/8b1eb13e663e45ed9e922bce28d841a9
+Chestnut, Castanea crenata https://sketchfab.com/3d-models/48cabdea35ed481da72f49f6c5d5385a
+Berries, Kadsura japonica https://sketchfab.com/3d-models/499d3ab3301a4e27be3b9e915d0b8aee
+Seed pod, Camellia sasanqua (gilded for the game) https://sketchfab.com/3d-models/5e5ba5f0ddc3476086e9d1be93ce6705
+
+Digital Archive of Natural History (DiNArDa), scanned with DISC3D
+Odontomachus davidsoni, CC BY 4.0 https://sketchfab.com/3d-models/24fbfe01c291423c9299ec4963f29c4e
+Carabus auronitens (bombardier beetle, re-shaped and recoloured after Pheropsophus jessoensis), CC BY 4.0 https://sketchfab.com/3d-models/138f12e0c10549bba03ec372e0e945dd
+Red oak acorn, CC0 https://sketchfab.com/3d-models/94bf085f6b5344afb18e45eb8fca5e85
+Pine cone 2, CC0 https://sketchfab.com/3d-models/7982178a74c24bfcbfa51af8cc726494
+
+Alexandre Tokovinine: UA MNH Rhino Beetle (shields of the Hercules beetle), CC BY 4.0 https://sketchfab.com/3d-models/87d857296547475aa16c854bf51cb91d
+University Libraries at Virginia Tech: Eastern Hercules Beetle (colours of the wing cases), CC BY 4.0 https://sketchfab.com/3d-models/a6f2a6fe7a3c4d19831f1bd79d664dcc
+b_nealie: Big hollow tree stump, CC BY 4.0 https://sketchfab.com/3d-models/ac4a0b1306734675abb09b2efaddec8b
+Michal Fanta: A Walnut, CC BY 4.0 https://sketchfab.com/3d-models/dd8ffd134d3a412e90e90070d9eaf9cf
+Prirodoslovni muzej Slovenije: Amanita muscaria, CC BY 4.0 https://sketchfab.com/3d-models/b393d75ab37b4be6ab6fabcc8cb39c2f
+Poly Haven https://polyhaven.com, CC0: soils, barks, rocks, ferns, weeds, twigs, the boot and the can, light of the forests
+ambientCG https://ambientcg.com, CC0: leaves, moss, foliage
+
+The other animals: 39 species and forms that a hero can be, and the small ones that a totem calls
+Where a scan is named, the body was built from it: cut into joints, re-shaped after pictures of the species, re-meshed and
+recoloured. Everything else was modelled and painted by hand to the measures of the pictures named.
+
+Scans of real specimens
+Antscan, micro-CT of ants (Economo Lab, Okinawa Institute of Science and Technology and others), CC BY 4.0
+https://doi.org/10.1038/s41592-026-03005-0
+  Paraponera clavata CASENT0878046, Dinoponera quadriceps CASENT0744656 (for D. gigantea), Myrmecia croslandi (for M. gulosa),
+  Daceton armigerum, Odontomachus troglodytes, queen (for O. davidsoni)
+ffish.asia / floraZia.com (Yuichi Kano), CC0 or CC BY 4.0
+  Prosopocoilus inclinatus (four stag beetles: jaws and bodies re-shaped) https://sketchfab.com/3d-models/9e9c7e0c0aeb4cf68e597dc4cb325506
+  Rhomborrhina japonica (three goliath beetles) https://sketchfab.com/3d-models/92d86ba23a814868b52b9a160603bb39
+  Rhyothemis fuliginosa (outline and veins of the wings) https://sketchfab.com/3d-models/16fb27f5346943899986a0cd5e6522ac
+  Ranatra chinensis https://sketchfab.com/3d-models/3b8c0f978bb142a2818e03f0b5bf2828
+  Laccotrephes japonensis https://sketchfab.com/3d-models/aa71ef8982204af19a3a1c4ff3e7da2e
+  Damaster blaptoides, CC0 (belly and cross-sections of Carabus blaptoides viridipennis) https://sketchfab.com/3d-models/19b10fb1cc5d4ef390972b6dbddc6991
+  Cryptotympana facialis (for C. atrata: recoloured, made slimmer; legs, wings and beak are new) https://sketchfab.com/3d-models/b86213db973145ba95badd70131c0611
+  Locusta migratoria https://sketchfab.com/3d-models/b63750b883b446358265beca24b566bf
+  Aquarius paludum (measured for the water strider Gerris gracilicornis: side view, veins) https://sketchfab.com/3d-models/64e742a4b5e54943907595ee75ef41a8
+Digital Archive of Natural History (DiNArDa), scanned with DISC3D, CC BY 4.0
+  Anoplophora chinensis (six longhorn beetles) https://sketchfab.com/3d-models/07215be55dd34f38aefdf1fbe48f6eb9
+  Cicindela campestris (for C. chinensis) https://sketchfab.com/3d-models/b13a625c2e3b4b6aa26a27711a0cac39
+  Anthaxia nitidula (head of the jewel beetle Chrysochroa) https://sketchfab.com/3d-models/83be3dfb337d4acf9ec71dde66619ec4
+  Tytthaspis sedecimpunctata, CC0 (legs and underside of the ladybird Harmonia axyridis) https://sketchfab.com/3d-models/b14201002b5e4a22957819204be935d0
+Bernardo.Delgado: Megasoma elephas, CC BY 4.0 https://sketchfab.com/3d-models/faf3adb1cffb447b930da6007cf488cc
+n1k77: Ghost Mantis (Phyllocrania paradoxa), a sculpture, CC BY 4.0 https://sketchfab.com/3d-models/031c3dc9ff774027b5c9a0ee330cebab
+Auckland Museum: Giant Weta (measured for Deinacrida heteracantha), CC BY 4.0 https://sketchfab.com/3d-models/b1059de0b5e847a7870fd97ecc3d0b3a
+
+Photographs whose patterns are part of a body (cut out, straightened, cleaned of light and shadow)
+Idolomantis diabolica: Chiara (iNaturalist), CC BY 4.0, GBIF 3325865539; Martin Tlustos (iNaturalist), CC0, GBIF 3391655243
+Pseudocreobotra wahlbergii: galpinmd (iNaturalist), CC0, GBIF 5837624540; rosshawkins (iNaturalist), CC0, GBIF 5839827826
+Acrocinus longimanus: Hackwitz, Vanersborgs Museum, CC BY 4.0, GBIF 6398498134; Julien Touroult (iNaturalist), CC BY 4.0, GBIF 6943590765
+Rosalia coelestis: Chao (iNaturalist), CC0, GBIF 4067612485
+Trachyderes mandibularis: University of Arizona Insect Collection, CC0, GBIF 4454113739
+Pseudolestes mirabilis: Naturalis Biodiversity Center RMNH.INS.1523508, CC0, GBIF 4033771325
+Cicindela chinensis: University of Kansas Biodiversity Institute SEMC001657684, CC BY 4.0, GBIF 6367141305 (recoloured after the living beetle)
+Kallima limborgii (both faces of the wings of the leafwing): Lee Kong Chian Natural History Museum, National University of
+Singapore, ZRC_ENT00027065, CC BY 4.0, GBIF 2847204423 (straightened, mirrored, hidden strips filled in, window made clear)
+
+Outlines, veins and spots drawn over a photograph
+Pepsis grossa, wings: The Trustees of the Natural History Museum, London, CC BY 4.0, GBIF 2236803010; Seth Wollney (iNaturalist), CC BY 4.0, GBIF 4908517433
+Stilbum cyanurum, wings: Benjamin Healley, Museums Victoria, CC BY 4.0, GBIF 3497681308
+Megascolia procer, wings: Naturalis Biodiversity Center, CC0, GBIF 3325323303; National Museum of Natural History Luxembourg, CC0, GBIF 1892159502
+Mormolyce phyllodes: The Trustees of the Natural History Museum, London, CC BY 4.0, GBIF 3387288529, 3387290511, 3387290512, 3387291516,
+3387291517, 3387291518
+Harmonia axyridis: Lilian Cooper, CC BY 4.0, GBIF 6160249597
+Cryptotympana atrata, wings: The Trustees of the Natural History Museum, London, CC BY 4.0, GBIF 1847650033
+Apis cerana, wings: Northern Arizona University, CC0, GBIF 4872847370
+Baliga (Hagenomyia) micans, larva, outline and spots: Kim, Hyun-tae (iNaturalist), CC BY 4.0, observation 2482822
+
+Pictures that shapes, sizes and colours were read from
+CC BY 4.0: Cheongweei Gan, Cheryl Stinchcomb, Ian Dugdale, Kai Squires (Hymenopus coronatus); James GBIF 4946329299 (Idolomantis diabolica);
+Paul Hoekman (Phyllocrania paradoxa); Julien Touroult GBIF 1847570035, Uriel Andres Camargo Londono GBIF 2988370751, Paul Prior
+GBIF 4080609614 (Dynastes neptunus); Bea Leiderman GBIF 6234626116 and 6234775195, Hackwitz, Vanersborgs Museum GBIF 6398495334,
+desertnaturalist GBIF 5920452265 (Golofa porteri); Gerry van Tonder (Macrodontia cervicornis); Rafael Tosi (Acrocinus longimanus);
+Kristiina Hurme, JR Ferrer-Paris, Alvaro Rivas Godin, Daniel Mesa (Psalidognathus friendii); Maf Yunda GBIF 6552754389, ETHZ
+GBIF 5939029806 (Cyclommatus metallifer); Hackwitz, Vanersborgs Museum GBIF 6398490318, ETHZ GBIF 5939011629 (Lamprima adolphinae);
+ETHZ GBIF 5939035998 (Homoderus mellyi); California Academy of Sciences / AntWeb (Dinoponera, Myrmecia, Daceton);
+Australian Museum, Elaine Tan (Myrmecia gulosa); Niko Ioannidis (Odontomachus)
+The Trustees of the Natural History Museum, London GBIF 2236802845 and 2236803387, IDClaire GBIF 6413960672 (Pepsis grossa);
+Albert Cardona, iNaturalist observation 91326608 (Stilbum cyanurum);
+Kim, Hyun-tae GBIF 1249276574, りなべる GBIF 4904321227 (Laccotrephes japonensis); ETHZ GBIF 5938998366, 5938998894 and 5938999245 (Carabus
+blaptoides viridipennis); Mattia Menchetti GBIF 3759984147, Rafael Carbonell Font GBIF 3881447544 (Paussus favieri);
+げっとり GBIF 6352674409, 6399754343, 6399775542, 6414118410 and 6414128366, Timur Kalininsky GBIF 6413823374, unipon GBIF 6441413068
+(Nipponoluciola cruciata); Rod Powell, Australian Museum GBIF 1100283236 (Cryptotympana atrata);
+Rainer Breitling GBIF 6130455368, Darren Obbard GBIF 6178707106 and 6178571534 (Apis cerana); Wesley Webb GBIF 3468940401,
+Kate Curtis GBIF 5063867920, Flavien Saboureau GBIF 5069978604 and 5069909764, Shaun Lee, iNaturalist observation 9081456
+(Deinacrida heteracantha); William Harland, iNaturalist observation 362635867 (Locusta migratoria);
+Licheng Shih GBIF 3858702634, Sagnik Dutta Roy GBIF 4978427460 (Gerris gracilicornis); Kim, Hyun-tae GBIF 1453238365 (larva of an antlion)
+CC0: Martin Tlustos, rosshawkins, galpinmd, Jun Matsui, Jim (iNaturalist); Yale Peabody Museum YPM ENT 451431; National Museum of
+Natural History Luxembourg; Arizona State University Hasbrouck Insect Collection ASUHIC0082835; Smithsonian NMNH (Eugenio Nearns);
+University of Texas Insect Collection (also Alejandro Santillana, Marshall Tidrick and Leticia Santillana, Insects Unlocked,
+GBIF 3818591334, Stilbum cyanurum); Naturalis; Natural History Museum, London; CBG
+Photography Group, USNM GBIF 3758704380 (Stilbum cyanurum); Kōsuke Onoda GBIF 6871521915, Chao GBIF 4067297566 (Ranatra chinensis);
+Colorado State University GBIF 4873698259 and 4873728636 (Apis cerana); Kennedy
+GBIF 6400699414, tuirnee GBIF 6422889009, 들꽃ㅅr랑 GBIF 6452077522, 木村龍之介 GBIF 6452407602 and 6452501880 (Cryptotympana atrata);
+Kōsuke Onoda GBIF 3858709088 (Nipponoluciola cruciata); george_vaughan GBIF 6452548026, Kōsuke Onoda GBIF 6551143566, Istvan Kovacs GBIF 6518642873 (Locusta migratoria);
+Ben Keen GBIF 4018113049, Jun MATSUI GBIF 5198597542 (Gerris gracilicornis); Naturalis Biodiversity Center RMNH.PSS.P.119, 121 and 123, GBIF 2434356827, 2434357441 and 2434357897 (the pseudoscorpion that rides
+on the harlequin beetle)
+CC BY-SA 4.0, only measured: Didier Descouens, Museum de Toulouse, Wikimedia Commons Megascolia_procer_MHNT_dos.jpg (proportions and
+yellow pattern of Megascolia procer); Edson Luis Fabro Gasperin, iNaturalist observation 25426241 (build of a Neocapritermes termite)
+Measures of the larva of an antlion: Zoological Studies 60:39 (2021), Baliga asakurae
+
+meshoptimizer (MeshoptSimplifier)
+https://github.com/zeux/meshoptimizer
+MIT License
+Copyright (C) 2016-2026, by Arseny Kapoulkine (arseny.kapoulkine@gmail.com)
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.
+
+IT03 model adapted from Megasoma actaeon by dendeba
+https://www.thingiverse.com/thing:3718226
+CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Changes include segmentation, textures, articulation, profile and horn reshaping, fracture surfaces and animation.
+
+Sound effects and forests
+Cut, filtered, played faster or slower, layered and mixed for this game from real recordings (tools/sound/cues.py, beds.py).
+Nothing in them is synthesised. The answers of a struck insect are recordings of other insects or of things that sound alike.
+
+Recordings from Freesound, CC BY 4.0 https://creativecommons.org/licenses/by/4.0/  (all of them changed as said above)
+Benboncan
+  Wind In Bamboo https://freesound.org/s/69760/
+  Ropeswoosh 1 https://freesound.org/s/77936/
+  Ropeswoosh 2 https://freesound.org/s/77937/
+  Ropeswoosh 4 https://freesound.org/s/78248/
+  Ropeswoosh 5 https://freesound.org/s/78249/
+CGEffex
+  Breaking large ice https://freesound.org/s/113679/
+  HugeThunder 01 https://freesound.org/s/158981/
+  HugeThunder 00 https://freesound.org/s/158982/
+dobroide
+  20060628.night.beetle https://freesound.org/s/20528/
+EminYILDIRIM
+  Water Bubbles https://freesound.org/s/536110/
+  Water Drop https://freesound.org/s/536111/
+  Water Drop https://freesound.org/s/536112/
+  Fire Sizzle https://freesound.org/s/544634/
+  Volcano Lava Steam Burst https://freesound.org/s/548009/
+  Dragon Wing Flap https://freesound.org/s/571563/
+  Fly Insect Buzz Close Range https://freesound.org/s/592219/
+  Underwater Bubbles https://freesound.org/s/592639/
+InspectorJ
+  Ambience, Rain, Moderate, A https://freesound.org/s/321176/
+  Fizzy Drink Can, Opening, D https://freesound.org/s/393874/
+  Fizzy Drink Can, Opening, C https://freesound.org/s/393875/
+  Fizzy Drink Can, Opening, B https://freesound.org/s/393876/
+  Fizzy Drink Can, Opening, A https://freesound.org/s/393877/
+  Fizzy Drink Can, Opening, E https://freesound.org/s/393878/
+  Bamboo Swing, A1 https://freesound.org/s/394415/
+  Bamboo Swing, A3 https://freesound.org/s/394416/
+  Bamboo Swing, A2 https://freesound.org/s/394417/
+  Bamboo Swing, A5 https://freesound.org/s/394420/
+  Bamboo Swing, A4 https://freesound.org/s/394421/
+  Bamboo Swing, A6 https://freesound.org/s/394441/
+  Stab, Metal Knife in Lettuce, D https://freesound.org/s/413493/
+  Stab, Metal Knife in Lettuce, C https://freesound.org/s/413494/
+  Stab, Metal Knife in Lettuce, B https://freesound.org/s/413495/
+  Stab, Metal Knife in Lettuce, A https://freesound.org/s/413496/
+Julien Nicolas
+  BLATTE CORPS https://freesound.org/s/133794/
+juskiddink
+  Aspen tree in strong wind https://freesound.org/s/78955/
+  Strong Wind through leaves https://freesound.org/s/81188/
+klankbeeld
+  Relaxing stream underwater SHORT 141015 0442 https://freesound.org/s/254078/
+reinsamba
+  131024 brook black forest https://freesound.org/s/204195/
+zimbot
+  CelerySnap1 https://freesound.org/s/89372/
+  CelerySnap2 https://freesound.org/s/89373/
+  CelerySnap3 https://freesound.org/s/89374/
+  Crunch https://freesound.org/s/244479/
+  CracklingSquish https://freesound.org/s/244480/
+  ExtendedCrush https://freesound.org/s/244483/
+  SmashingResonance https://freesound.org/s/244492/
+
+Recordings from Freesound, CC0 https://creativecommons.org/publicdomain/zero/1.0/  (author: https://freesound.org/s/<number>/)
+000600: 187136
+Ali_6868: 384905 384906
+antoineopeng: 447319
+bbrocer: 398692
+Bini_trns: 354096 354098 354099
+Breviceps: 466795
+bsmacbride: 108524
+Camilo_Vargas13: 429787
+clgood: 436505
+cognito perceptu: 536900
+deleted_user_2104797: 164486
+deleted_user_7146007: 383799
+Engineer_815: 520071
+falcospizaetus: 489912 489913 489914 489915 489927 489935 489936 489937 489938
+felix.blume: 414110 584669
+FunWithSound: 402781
+Garuda1982: 575645
+jaegrover: 240549
+jc.sg: 565624 565625 565626
+Joao_Janz: 478704 478705 484021 484024 485240 485241 485242 485243 485244 485245 485246 485247 485248 485260 485261
+   485263 485264 485265 485266 485267 485269 504281 504282 504283 504284 504288 504387 504398 504405 504424 504438
+   504441 504442 504443 504444 504445 504446 504447 504458 504459 504478 504479 504480 504481 504482
+Kinoton: 351277 352845 397113 438977
+klangkonserve: 172624 172625 172626
+klau78: 546821
+krb21: 118608
+kyles: 177667 177671 452109 452244
+LamaMakesMusic: 403521 403523 403530 403624 403639 403641 403642 403643 403644 403645
+lolamadeus: 179365
+magnuswaker: 524216 524219 524222
+martinimeniscus: 162887
+MrFossy: 521844 589379 589450 589452
+newagesoup: 348241 348242 348243 348244
+nicotep: 547897 623758
+Nightflame: 422494 422495 422496 422497 422499 422504 422506 422508 422513
+Nox_Sound: 473583 495390 496420 506910 554148 558824 570492
+pimstoltz: 520882
+qubodup: 162900
+Rudmer_Rotteveel: 502505 502511 506659 506661 506662 506664 536407
+SamuelGremaud: 411810 411811 462922 517650 517651
+Sheyvan: 469608 470084 470122 475332 519006 519008 524290 540230 567053 568293 568294 568295 568298 568299 568301
+   568416 568417 568418 568419 568420 568421 569417 569418 569419 569422 569423 569428 569734 569735 569736 569737
+   569738 569739
+SpliceSound: 260130
+Spoxe: 459476
+squareal: 237407
+tbsounddesigns: 530146 530147 530149 530150 530151 530153
+ThePriest909: 278151
+toddcircle: 443886 443890
+typeoo: 521498
+warrenXG: 502207 502208 502209 502210 502211
+xenognosis: 137258
+Yin_Yang_Jake007: 415203
+Yuval: 198818
+
+Drums, wood blocks, claves, gongs, cymbals and harp of the effects: VSCO 2 Community Edition 1.1, CC0
+Versilian Studios / Sam Gossner, and Ivy Audio / Simon Dalzell where applicable
+https://versilian-studios.com/vsco-community/   https://github.com/sgossner/VSCO-2-CE
+
+Music
+Written for this game as scores (tools/sound/scores.py) and played by an AI model, ACE Music V1 Flash, on the maker's own computer;
+then chosen, cut to the bar and mastered. No musician played it.
+https://huggingface.co/ACE-Music/ACE-Music-V1-Flash
+
+three
+The MIT License
+
+Copyright © 2010-2026 three.js authors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.
+
+
+@fontsource-variable/pretendard
+Copyright (c) 2021, Kil Hyung-jin (https://github.com/orioncactus/pretendard),
+with Reserved Font Name 'Pretendard'.
+
+Copyright 2014-2021 Adobe (http://www.adobe.com/),
+with Reserved Font Name 'Source'.
+Source is a trademark of Adobe in the United States and/or other countries.
+
+Copyright (c) 2016 The Inter Project Authors (https://github.com/rsms/inter),
+with Reserved Font Name 'Inter'.
+
+Copyright 2021 The M+ FONTS Project Authors (https://github.com/coz-m/MPLUS_FONTS),
+with Reserved Font Name 'M PLUS 1'.
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+This license is copied below, and is also available with a FAQ at:
+https://scripts.sil.org/OFL
+
+
+-----------------------------------------------------------
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+-----------------------------------------------------------
+
+PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font creation
+efforts of academic and linguistic communities, and to provide a free and
+open framework in which fonts may be shared and improved in partnership
+with others.
+
+The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves. The
+fonts, including any derivative works, can be bundled, embedded, 
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply
+to any document created using the fonts or their derivatives.
+
+DEFINITIONS
+"Font Software" refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such. This may
+include source files, build scripts and documentation.
+
+"Reserved Font Name" refers to any names specified as such after the
+copyright statement(s).
+
+"Original Version" refers to the collection of Font Software components as
+distributed by the Copyright Holder(s).
+
+"Modified Version" refers to any derivative made by adding to, deleting,
+or substituting -- in part or in whole -- any of the components of the
+Original Version, by changing formats or by porting the Font Software to a
+new environment.
+
+"Author" refers to any designer, engineer, programmer, technical
+writer or other person who contributed to the Font Software.
+
+PERMISSION & CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed, modify,
+redistribute, and sell modified and unmodified copies of the Font
+Software, subject to the following conditions:
+
+1) Neither the Font Software nor any of its individual components,
+in Original or Modified Versions, may be sold by itself.
+
+2) Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
+included either as stand-alone text files, human-readable headers or
+in the appropriate machine-readable metadata fields within text or
+binary files as long as those fields can be easily viewed by the user.
+
+3) No Modified Version of the Font Software may use the Reserved Font
+Name(s) unless explicit written permission is granted by the corresponding
+Copyright Holder. This restriction only applies to the primary font name as
+presented to the users.
+
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+Software shall not be used to promote, endorse or advertise any
+Modified Version, except to acknowledge the contribution(s) of the
+Copyright Holder(s) and the Author(s) or with their explicit written
+permission.
+
+5) The Font Software, modified or unmodified, in part or in whole,
+must be distributed entirely under this license, and must not be
+distributed under any other license. The requirement for fonts to
+remain under this license does not apply to any document created
+using the Font Software.
+
+TERMINATION
+This license becomes null and void if any of the above conditions are
+not met.
+
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE.
+
+
+@fontsource/teko
+Copyright 2023 The Teko Project Authors (https://www.github.com/googlefonts/teko)
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+This license is copied below, and is also available with a FAQ at:
+http://scripts.sil.org/OFL
+
+
+-----------------------------------------------------------
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+-----------------------------------------------------------
+
+PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font creation
+efforts of academic and linguistic communities, and to provide a free and
+open framework in which fonts may be shared and improved in partnership
+with others.
+
+The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves. The
+fonts, including any derivative works, can be bundled, embedded,
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply
+to any document created using the fonts or their derivatives.
+
+DEFINITIONS
+"Font Software" refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such. This may
+include source files, build scripts and documentation.
+
+"Reserved Font Name" refers to any names specified as such after the
+copyright statement(s).
+
+"Original Version" refers to the collection of Font Software components as
+distributed by the Copyright Holder(s).
+
+"Modified Version" refers to any derivative made by adding to, deleting,
+or substituting -- in part or in whole -- any of the components of the
+Original Version, by changing formats or by porting the Font Software to a
+new environment.
+
+"Author" refers to any designer, engineer, programmer, technical
+writer or other person who contributed to the Font Software.
+
+PERMISSION & CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed, modify,
+redistribute, and sell modified and unmodified copies of the Font
+Software, subject to the following conditions:
+
+1) Neither the Font Software nor any of its individual components,
+in Original or Modified Versions, may be sold by itself.
+
+2) Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
+included either as stand-alone text files, human-readable headers or
+in the appropriate machine-readable metadata fields within text or
+binary files as long as those fields can be easily viewed by the user.
+
+3) No Modified Version of the Font Software may use the Reserved Font
+Name(s) unless explicit written permission is granted by the corresponding
+Copyright Holder. This restriction only applies to the primary font name as
+presented to the users.
+
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+Software shall not be used to promote, endorse or advertise any
+Modified Version, except to acknowledge the contribution(s) of the
+Copyright Holder(s) and the Author(s) or with their explicit written
+permission.
+
+5) The Font Software, modified or unmodified, in part or in whole,
+must be distributed entirely under this license, and must not be
+distributed under any other license. The requirement for fonts to
+remain under this license does not apply to any document created
+using the Font Software.
+
+TERMINATION
+This license becomes null and void if any of the above conditions are
+not met.
+
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE.
+
+
+@fontsource/barlow-condensed
+Copyright 2017 The Barlow Project Authors (https://github.com/jpt/barlow) BarlowCondensed-ThinItalic.ttf: Copyright 2017 The Barlow Project Authors (https://github.com/jpt/barlow) BarlowCondensed-ExtraLight.ttf: Copyright 2017 The Barlow Project Authors (https://github.com/jpt/barlow) BarlowCondensed-ExtraLightItalic.ttf: Copyright 2017 The Barlow Project Authors (https://github.com/jpt/barlow) BarlowCondensed-Light.ttf: Copyright 2017 The Barlow Project Authors (https://github.com/jpt/barlow) BarlowCondensed-LightItalic.ttf: Copyright 2017 The Barlow Project Authors (https://github.com/jpt/barlow) BarlowCondensed-Regular.ttf: Copyright 2017 The Barlow Project Authors (https://github.com/jpt/barlow) BarlowCondensed-Italic.ttf: Copyright 2017 The Barlow Project Authors (https://github.com/jpt/barlow) BarlowCondensed-Medium.ttf: Copyright 2017 The Barlow Project Authors (https://github.com/jpt/barlow) BarlowCondensed-MediumItalic.ttf: Copyright 2017 The Barlow Project Authors (https://github.com/jpt/barlow) BarlowCondensed-SemiBold.ttf: Copyright 2017 The Barlow Project Authors (https://github.com/jpt/barlow) BarlowCondensed-SemiBoldItalic.ttf: Copyright 2017 The Barlow Project Authors (https://github.com/jpt/barlow) BarlowCondensed-Bold.ttf: Copyright 2017 The Barlow Project Authors (https://github.com/jpt/barlow) BarlowCondensed-BoldItalic.ttf: Copyright 2017 The Barlow Project Authors (https://github.com/jpt/barlow) BarlowCondensed-ExtraBold.ttf: Copyright 2017 The Barlow Project Authors (https://github.com/jpt/barlow) BarlowCondensed-ExtraBoldItalic.ttf: Copyright 2017 The Barlow Project Authors (https://github.com/jpt/barlow) BarlowCondensed-Black.ttf: Copyright 2017 The Barlow Project Authors (https://github.com/jpt/barlow) BarlowCondensed-BlackItalic.ttf: Copyright 2017 The Barlow Project Authors (https://github.com/jpt/barlow)
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+This license is copied below, and is also available with a FAQ at:
+http://scripts.sil.org/OFL
+
+
+-----------------------------------------------------------
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+-----------------------------------------------------------
+
+PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font creation
+efforts of academic and linguistic communities, and to provide a free and
+open framework in which fonts may be shared and improved in partnership
+with others.
+
+The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves. The
+fonts, including any derivative works, can be bundled, embedded,
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply
+to any document created using the fonts or their derivatives.
+
+DEFINITIONS
+"Font Software" refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such. This may
+include source files, build scripts and documentation.
+
+"Reserved Font Name" refers to any names specified as such after the
+copyright statement(s).
+
+"Original Version" refers to the collection of Font Software components as
+distributed by the Copyright Holder(s).
+
+"Modified Version" refers to any derivative made by adding to, deleting,
+or substituting -- in part or in whole -- any of the components of the
+Original Version, by changing formats or by porting the Font Software to a
+new environment.
+
+"Author" refers to any designer, engineer, programmer, technical
+writer or other person who contributed to the Font Software.
+
+PERMISSION & CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed, modify,
+redistribute, and sell modified and unmodified copies of the Font
+Software, subject to the following conditions:
+
+1) Neither the Font Software nor any of its individual components,
+in Original or Modified Versions, may be sold by itself.
+
+2) Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
+included either as stand-alone text files, human-readable headers or
+in the appropriate machine-readable metadata fields within text or
+binary files as long as those fields can be easily viewed by the user.
+
+3) No Modified Version of the Font Software may use the Reserved Font
+Name(s) unless explicit written permission is granted by the corresponding
+Copyright Holder. This restriction only applies to the primary font name as
+presented to the users.
+
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+Software shall not be used to promote, endorse or advertise any
+Modified Version, except to acknowledge the contribution(s) of the
+Copyright Holder(s) and the Author(s) or with their explicit written
+permission.
+
+5) The Font Software, modified or unmodified, in part or in whole,
+must be distributed entirely under this license, and must not be
+distributed under any other license. The requirement for fonts to
+remain under this license does not apply to any document created
+using the Font Software.
+
+TERMINATION
+This license becomes null and void if any of the above conditions are
+not met.
+
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE.
+
+three-mesh-bvh
+MIT License
+
+Copyright (c) 2018 Garrett Johnson
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+cannon-es
+/*
+ * Copyright (c) 2015 cannon.js Authors
+ *
+ * Permission is hereby granted, free of charge, to any person
+ * obtaining a copy of this software and associated documentation
+ * files (the "Software"), to deal in the Software without
+ * restriction, including without limitation the rights to use, copy,
+ * modify, merge, publish, distribute, sublicense, and/or sell copies
+ * of the Software, and to permit persons to whom the Software is
+ * furnished to do so, subject to the following conditions:
+ *
+ * The above copyright notice and this permission notice shall be
+ * included in all copies or substantial portions of the Software.
+ *
+ * THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+ * EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+ * MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND
+ * NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE
+ * LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION
+ * OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION
+ * WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+ */
