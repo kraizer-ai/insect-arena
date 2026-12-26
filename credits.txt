@@ -40,7 +40,7 @@ b_nealie: Big hollow tree stump, CC BY 4.0 https://sketchfab.com/3d-models/ac4a0
 Michal Fanta: A Walnut, CC BY 4.0 https://sketchfab.com/3d-models/dd8ffd134d3a412e90e90070d9eaf9cf
 Prirodoslovni muzej Slovenije: Amanita muscaria, CC BY 4.0 https://sketchfab.com/3d-models/b393d75ab37b4be6ab6fabcc8cb39c2f
 Poly Haven https://polyhaven.com, CC0: soils, barks, rocks, ferns, weeds, twigs, the boot and the can, light of the forests
-ambientCG https://ambientcg.com, CC0: leaves, moss, foliage, and the cloth, leather, metal, wood and stone of the costumes
+ambientCG https://ambientcg.com, CC0: leaves, moss, foliage
 
 The other animals: 39 species and forms that a hero can be, and the small ones that a totem calls
 Where a scan is named, the body was built from it: cut into joints, re-shaped after pictures of the species, re-meshed and
